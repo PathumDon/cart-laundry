@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter);
+  --color-brand-blue: #00AEEF;
+  --color-brand-white: #FFFFFF;
+  --color-brand-grey: #F4F7F6;
+  
+  --color-background: var(--color-brand-grey);
+  --color-foreground: #171717;
+}
+
+:root {
+  --background: #F4F7F6;
+  --foreground: #171717;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-sm;
+  }
+}
